@@ -1,0 +1,19 @@
+{
+  "name": "newupdatepayflex0033",
+  "version": "1.0.0",
+  "description": "BoostPayFlex Update - Static HTML site with Vercel Speed Insights",
+  "scripts": {
+    "build": "echo 'Static HTML - no build step required'",
+    "deploy": "vercel deploy"
+  },
+  "dependencies": {
+    "@vercel/speed-insights": "^1.0.14"
+  },
+  "devDependencies": {},
+  "keywords": [
+    "payflex",
+    "boost"
+  ],
+  "author": "",
+  "license": "ISC"
+}
